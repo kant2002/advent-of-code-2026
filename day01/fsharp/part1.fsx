@@ -1,7 +1,7 @@
 open System.IO
 open System.Collections.Generic
 
-let content = File.ReadAllLines("../../input.txt") |> Seq.map int
+let content = File.ReadAllLines("../input.txt") |> Seq.map int
 let stats =
     content 
     |> Seq.fold (fun (d: Dictionary<int, int>) (n: int) -> 

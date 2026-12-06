@@ -1,0 +1,10 @@
+name = "day02"
+version = "0.1.0"
+defaultTargets = ["day02"]
+
+[[lean_lib]]
+name = "Shared"
+
+[[lean_exe]]
+name = "day02"
+root = "Main"

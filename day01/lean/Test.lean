@@ -1,4 +1,4 @@
-import Day01
+import Shared
 
 #guard match parseNumbers "12\n 3\r\n\n0\n" with
   | .ok numbers => numbers == [12, 3, 0]

@@ -11,6 +11,16 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
-      - uses: leanprover/lean-action@v1
+      - name: Day 01. Lean
+        uses: leanprover/lean-action@v1
         with:
           lake-package-directory: day01/lean
+      - name: Day 01. F#
+        run: dotnet fsi task.fsx
+        working-directory: day01/fsharp
+      - name: Day 02. F#
+        run: dotnet fsi task.fsx
+        working-directory: day02/fsharp
+      - name: Day 03. F#
+        run: dotnet fsi task.fsx
+        working-directory: day03/fsharp
